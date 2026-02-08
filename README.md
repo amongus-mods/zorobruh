@@ -1,4 +1,3 @@
-# zorobruh
 # 💫 About Me:
 Trying to host minecraft server<br>Among us mod menu<br>Discord Quests etc...<br>Be kind to everyone even if they don't deserve it.
 
